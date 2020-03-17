@@ -7,7 +7,7 @@ Group members include:
 - Nathan Mendes (Frontend engineer)
 
 ### Preparation:
-- Discuss schema, roles and general goals of the website - **everyone**
+- Discuss schema, roles and general goals of the website
 
 ### Every other day:
-- Get shit done - **everyone**
+- Get stuff done
