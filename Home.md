@@ -1,4 +1,4 @@
-# Welcome to the fly-reviews wiki!
+# Welcome to the AirportAdvisor wiki!
 
 - [Background and Overview](https://github.com/mendesnathanj/fly-reviews/wiki/Background-and-Overview)
 - [Functionality and MVPs](https://github.com/mendesnathanj/fly-reviews/wiki/Functionality-and-MVPs)
