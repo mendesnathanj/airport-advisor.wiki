@@ -20,15 +20,15 @@ Group members include:
 - Create components for review page - **Nathan**
 
 ### Day 3:
-- Create backend routes - ** Hyo Lim and Dilan**
+- Create backend routes - **Hyo Lim and Dilan**
 - Create components for sign up / login form - **Terry**
 - Create components for review form - **Nathan**
 
 ### Day 4:
-- Add validations - ** Hyo Lim and Dilan**
+- Add validations - **Hyo Lim and Dilan**
 - Research more about Trip Advisor api - **Nathan and Terry**
 - Begin creating component skeletons for Trip Advisor api - **Nathan and Terry** 
 
 ### Day 5:
-- Seed database and parse data - ** Hyo Lim and Dilan**
+- Seed database and parse data - **Hyo Lim and Dilan**
 - Create components for Trip Advisor api - **Nathan and Terry**
