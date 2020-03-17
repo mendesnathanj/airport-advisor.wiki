@@ -1,5 +1,4 @@
 ## Background and Overview
----
 
 Flying can be a very stressful experience.  
 
