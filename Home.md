@@ -1,6 +1,10 @@
-# Welcome to the AirportAdvisor wiki!
+Welcome to the AirportAdvisor wiki!
 
-- [Background and Overview](https://github.com/mendesnathanj/airport-advisor/wiki/Background-and-Overview)
-- [Functionality and MVPs](https://github.com/mendesnathanj/airport-advisor/wiki/Functionality-and-MVPs)
-- [Group Members and Work Breakdown](https://github.com/mendesnathanj/airport-advisor/wiki/Group-Members-and-Work-Breakdown)
-- [Technologies and Technical Challenges](https://github.com/mendesnathanj/airport-advisor/wiki/Technologies-and-Technical-Challenges)
+
+# # AirportAdvisor Design Documents
+[AirportAdvisor Live] (heroku link here)
+
+* [Background and Overview](https://github.com/mendesnathanj/airport-advisor/wiki/Background-and-Overview)
+* [Functionality and MVPs](https://github.com/mendesnathanj/airport-advisor/wiki/Functionality-and-MVPs)
+* [Group Members and Work Breakdown](https://github.com/mendesnathanj/airport-advisor/wiki/Group-Members-and-Work-Breakdown)
+* [Technologies and Technical Challenges](https://github.com/mendesnathanj/airport-advisor/wiki/Technologies-and-Technical-Challenges)
